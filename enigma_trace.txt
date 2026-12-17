@@ -1,0 +1,180 @@
+
+INPUT: H
+Plugboard: H → M
+Rotor I: → Q
+Rotor II: → U
+Rotor III: → Q
+Reflector: → E
+Back III: → H
+Back II: → B
+Back I: → Q
+Plugboard final: → J
+OUTPUT: J
+
+INPUT: E
+Plugboard: E → X
+Rotor I: → C
+Rotor II: → K
+Rotor III: → A
+Reflector: → Y
+Back III: → R
+Back II: → T
+Back I: → W
+Plugboard final: → V
+OUTPUT: V
+
+INPUT: L
+Plugboard: L → T
+Rotor I: → A
+Rotor II: → M
+Rotor III: → U
+Reflector: → C
+Back III: → X
+Back II: → O
+Back I: → K
+Plugboard final: → Z
+OUTPUT: Z
+
+INPUT: L
+Plugboard: L → T
+Rotor I: → D
+Rotor II: → V
+Rotor III: → B
+Reflector: → R
+Back III: → I
+Back II: → M
+Back I: → E
+Plugboard final: → X
+OUTPUT: X
+
+INPUT: O
+Plugboard: O → F
+Rotor I: → U
+Rotor II: → T
+Rotor III: → T
+Reflector: → Z
+Back III: → P
+Back II: → H
+Back I: → N
+Plugboard final: → N
+OUTPUT: N
+
+INPUT: H
+Plugboard: H → M
+Rotor I: → G
+Rotor II: → D
+Rotor III: → N
+Reflector: → K
+Back III: → A
+Back II: → X
+Back I: → Q
+Plugboard final: → J
+OUTPUT: J
+
+INPUT: E
+Plugboard: E → X
+Rotor I: → L
+Rotor II: → B
+Rotor III: → F
+Reflector: → S
+Back III: → Y
+Back II: → W
+Back I: → P
+Plugboard final: → B
+OUTPUT: B
+
+INPUT: I
+Plugboard: I → R
+Rotor I: → W
+Rotor II: → Y
+Rotor III: → S
+Reflector: → F
+Back III: → B
+Back II: → L
+Back I: → Y
+Plugboard final: → Y
+OUTPUT: Y
+
+INPUT: L
+Plugboard: L → T
+Rotor I: → P
+Rotor II: → W
+Rotor III: → J
+Reflector: → X
+Back III: → O
+Back II: → J
+Back I: → V
+Plugboard final: → W
+OUTPUT: W
+
+INPUT: H
+Plugboard: H → M
+Rotor I: → T
+Rotor II: → R
+Rotor III: → Y
+Reflector: → A
+Back III: → K
+Back II: → C
+Back I: → I
+Plugboard final: → R
+OUTPUT: R
+
+INPUT: I
+Plugboard: I → R
+Rotor I: → N
+Rotor II: → G
+Rotor III: → H
+Reflector: → D
+Back III: → Z
+Back II: → F
+Back I: → X
+Plugboard final: → E
+OUTPUT: E
+
+INPUT: T
+Plugboard: T → L
+Rotor I: → V
+Rotor II: → J
+Rotor III: → W
+Reflector: → V
+Back III: → S
+Back II: → I
+Back I: → O
+Plugboard final: → F
+OUTPUT: F
+
+INPUT: L
+Plugboard: L → T
+Rotor I: → G
+Rotor II: → D
+Rotor III: → N
+Reflector: → K
+Back III: → A
+Back II: → X
+Back I: → O
+Plugboard final: → F
+OUTPUT: F
+
+INPUT: E
+Plugboard: E → X
+Rotor I: → V
+Rotor II: → J
+Rotor III: → W
+Reflector: → V
+Back III: → S
+Back II: → I
+Back I: → F
+Plugboard final: → O
+OUTPUT: O
+
+INPUT: R
+Plugboard: R → I
+Rotor I: → S
+Rotor II: → N
+Rotor III: → P
+Reflector: → I
+Back III: → Q
+Back II: → Z
+Back I: → X
+Plugboard final: → E
+OUTPUT: E
